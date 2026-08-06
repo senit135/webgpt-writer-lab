@@ -1,0 +1,12 @@
+{
+  "name": "webgpt-writer-lab",
+  "version": "0.1.0",
+  "description": "Playground for the Web ChatGPT Git writer agent",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
