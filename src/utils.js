@@ -2,6 +2,10 @@ export function add(a, b) {
   return a + b;
 }
 
+export function double(n) {
+  return n * 2;
+}
+
 export function toTitleCase(s) {
   return s
     .toLowerCase()
